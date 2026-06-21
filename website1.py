@@ -78,3 +78,28 @@ with col_tombol:
         st.balloons() # Efek Balon Terbang
         st.snow()     # Efek Salju Turun barengan biar rame!
         st.toast("Terima kasih dukungannya, Bro! Auto semangat ngoding Unity!", icon="🔥")
+# 6. TOMBOL INTERAKTIF UNTUK DONASI / DUKUNGAN
+
+st.write("---")
+
+st.markdown("<p style='text-align: center;'>Suka dengan kegigihan gw? Tekan tombol di bawah buat semangatin via SociaBuzz!</p>", unsafe_allow_html=True)
+
+
+
+# Membuat tombol di posisi tengah (center)
+
+_, col_tombol, _ = st.columns([1,1,1])
+
+with col_tombol:
+
+    # GANTI link di bawah ini dengan URL akun SociaBuzz kamu sendiri ya!
+
+    st.link_button(
+
+        "☕ Dukung via SociaBuzz", 
+
+        "https://sociabuzz.com/fear4sin_/tribe",  # <-- Ganti ini dengan link SociaBuzz-mu
+
+        use_container_width=True
+
+    )
